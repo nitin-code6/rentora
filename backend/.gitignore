@@ -1,0 +1,35 @@
+# dependencies
+node_modules/
+
+# environment variables
+.env
+
+# logs
+logs
+*.log
+npm-debug.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# build folders
+dist/
+build/
+
+# test files
+tests/
+coverage/
+internship_report/
+
+# editor files
+.vscode/
+.idea/
+
+# temporary files
+*.tmp
+*.temp
+
+# seed script files
+seedAdmin.js
+scripts/seedAdmin.js
