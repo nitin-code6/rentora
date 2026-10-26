@@ -1,0 +1,29 @@
+# Dependencies
+node_modules/
+
+# Environment
+.env
+*.env.local
+
+# Logs
+*.log
+logs/
+
+# Test coverage & Temporary
+coverage/
+*.tmp
+*.temp
+
+# Internship report folder (ignored)
+internship_report/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# seed script files
+seedAdmin.js
+backend/seedAdmin.js
+backend/scripts/seedAdmin.js
