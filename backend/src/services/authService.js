@@ -54,7 +54,7 @@ function setTokenCookies(res, accessToken, refreshToken) {
         secure: true,
         sameSite: "none",
         maxAge: 7 * 24 * 60 * 60 * 1000,
-        path: "/auth",
+        path: "/api/auth",
     });
 }
 
@@ -69,7 +69,7 @@ function clearTokenCookies(res) {
         httpOnly: true,
         secure: true,
         sameSite: "none",
-        path: "/auth"
+        path: "/api/auth"
     });
 }
 
