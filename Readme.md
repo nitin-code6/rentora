@@ -24,7 +24,7 @@ In many rented homes, repairs are chased over phone calls, shared facilities are
 | **Maintenance board** | **My bookings** |
 | ![Maintenance requests grouped by pending, in progress and resolved](docs/screenshots/maintenance.png) | ![Upcoming property and amenity bookings](docs/screenshots/bookings.png) |
 
-<sub>Captured from the app running locally with generated sample data. Property photos are placeholders.</sub>
+Captured from the app running locally with generated sample data. Property photos are placeholders.
 
 ## What it does
 
